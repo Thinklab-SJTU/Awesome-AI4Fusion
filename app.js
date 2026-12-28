@@ -386,10 +386,6 @@ async function init(){
   const latest=records.reduce((last,p)=>p.added&&(!last||p.added>=last.added)?p:last,null);
   const release=p=>['AI会议补录','跨会议补查'].includes(p.batch)?'文献深度补查':p.batch;
   const recent=p=>latest&&p.added===latest.added&&release(p)===release(latest);
-  if(latest){
-   $('#recent').textContent='本次新增 '+records.filter(recent).length+' 篇';
-   $('#recent').hidden=false;
-  }
   for(const p of records){
    p.search=searchIndex(p,recent(p));
    byId.set(p.id,p);
