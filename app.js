@@ -334,13 +334,11 @@ function bind(){
   copy(link.href,state.fav?'已复制检索链接，个人收藏仅本机可见':'已复制分享链接');
  };
  $('#about').onclick=()=>showDialog('关于 Fusion Atlas','<h3>AI for Fusion 文献库</h3><p>本库收录 '+records.length+' 篇聚变 AI 应用及相关物理、计算和实验文献。研究领域、方法和主题可组合筛选。同组多选时，满足其中一项即可。</p>'+
-  '<p class="more"><a href="?q=KDD">KDD</a> 收录 AI for Sciences 赛道的三篇聚变长文。<a href="?q=会议复核">会议复核</a> 另列 IEEE VIS 的 TVCG 特刊、AAAI 摘要转载、IJCAI 专题与两篇 Findings。搜索「本次新增」可查看最近一批收录的文献。</p>'+
-  '<p class="more"><a href="?q=CCF-A">CCF-A</a> 按 <a href="https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml" target="_blank" rel="noopener noreferrer">CCF 第七版</a> 的会议名单检索。可分看<a href="?q=CCF-A%20已发表">已发表</a>和<a href="?q=CCF-A%20录用">已录用待核论文集</a>的条目。期刊特刊、摘要转载和 Findings 单列。</p>'+
   '<details class="more guideDetails"><summary>方法分类与「聚焦 AI 方法」说明</summary>'+methodGuide()+'</details>'+
   '<p>可按英文题名、作者、会议、关键词、装置、DOI 或 arXiv 编号检索。期刊按在线发表年份筛选，无在线日期时使用卷期年。会议按会议年筛选，录用依据可在会议官网或 OpenReview 查看。预印本与正式版本合并为一条。</p>'+
   '<p>搜索「AI顶会」查看 NeurIPS、ICML、ICLR、KDD、IJCAI、AAAI、UAI 的主会与正式赛道论文。「AI会议」还包括 SDM、IROS、L4DC、ICNN、IJCNN、CEC、GECCO 和 ACL、EMNLP 的 Findings。新收会议论文可加「聚变核心」或「聚变算例」区分研究重点。</p>'+
   '<p>搜索「Nature系列」查看 Nature 及旗下期刊，含 Scientific Reports。可用「Nature主刊」「Nature子刊」分别检索。搜索「仿星器清单」可查看线圈、平衡、稳定性与优化基准专题的 8 篇文献。</p>'+
-  '<p>中文简述和方法分类依据公开题录、摘要及部分全文整理，供检索参考。原文以出版方或作者提供的版本为准。部分全文可能需要机构权限。</p><p>收藏保存在当前浏览器，不会随分享链接发送。清除浏览器数据会删除收藏。</p><p class="more">书目整理于 2026 年 12 月，参考了 <a href="https://ai4edu.sjtu.edu.cn/fusion/awesome.html" target="_blank" rel="noopener noreferrer">Awesome AI4Fusion</a> 等公开资料。</p>');
+  '<p>中文简述和方法分类依据公开题录、摘要及部分全文整理，供检索参考。原文以出版方或作者提供的版本为准。部分全文可能需要机构权限。</p><p>收藏保存在当前浏览器，不会随分享链接发送。清除浏览器数据会删除收藏。</p>');
  $('#top').onclick=()=>window.scrollTo({top:0});
  $('#mobileFilter').onclick=()=>$('#filterDialog').showModal();
  $('#detail').addEventListener('close',closeDetail);
