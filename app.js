@@ -70,7 +70,7 @@ function searchIndex(p,recent){
  // Keep word and field boundaries. Index both parts and the intact device code (W7-X, W7X).
  const text=fold([p.title,p.alternateTitle,...p.authors,...(p.authorsZh||[]),p.topic,p.task,p.venue,p.category,p.summary,p.doi,p.arxiv,
   p.methodNote,p.methodGroup==='classic'?'经典机器学习 classical ML':p.methodGroup==='mixed'?'经典机器学习 神经网络 classical ML':'',
-  p.device,p.method,p.publication,p.year,p.firstYear,p.id,
+  p.device,p.method,p.publication,p.year,p.firstYear,p.id,p.surveyName,
   p.category==='托卡马克'?'tokamak tokmak':p.category==='激光与惯性约束'?'激光聚变 laser fusion ICF':'',
   p.added?['收录'+p.added.replaceAll('-',''),p.batch,p.id[0]+'批次',recent?'本次新增':''].join(' '):'',
   conferenceTerms(p),venueReview.has(p.id)?'会议复核':'',studyNames[p.id],stellarList.has(p.id)?'仿星器清单':'',
@@ -79,9 +79,10 @@ function searchIndex(p,recent){
  const tokens=new Set(text.match(/[a-z0-9]+/g));
  for(const code of text.match(/[a-z0-9]+(?:-[a-z0-9]+)+/g)||[])tokens.add(code.replaceAll('-',''));
  if(tokens.has('elms')||text.match(elmPhrase))tokens.add('elm');
- return {text,tokens,relevance:p.relevance,methodGroup:p.methodGroup,doi:fold(p.doi),alternateDoi:fold(p.alternateDoi||''),arxiv:arxivId(fold(p.arxiv))};
+ return {text,tokens,selected:!!p.surveyName,relevance:p.relevance,methodGroup:p.methodGroup,doi:fold(p.doi),alternateDoi:fold(p.alternateDoi||''),arxiv:arxivId(fold(p.arxiv))};
 }
 function searchTerm(word){
+ if(word==='精选')return index=>index.selected;
  if(word==='聚变核心'||word==='聚变算例')return index=>index.relevance===word;
  const id=word.replace(/^doi:/,'').replace(/^(?:https?:\/\/)?(?:dx\.)?doi\.org\//,'')
   .split(/[?#]/,1)[0].replace(/[/.,;。]+$/,'');
@@ -93,6 +94,7 @@ function searchTerm(word){
  return index=>index.text.includes(word)||index.tokens.has(word);
 }
 function searchTerms(q){
+ q=q.replace(/(?:\bsurvey\s*)?精选(?:论文|文献)?/gi,'精选');
  q=q.replace(/\bccf[\s‐‑–—-]*a(?:类会议|类|会议)?/gi,'CCF-A');
  q=q.replace(/\b(ai|nature)\s+(顶会|会议|系列|主刊|子刊)/gi,'$1$2');
  const label=fold(q).replace(/\s+/g,'');
@@ -378,7 +380,7 @@ function bind(){
 }
 async function init(){
  try{
-  const resp=await fetch('./papers.json?v=d20187e9');if(!resp.ok)throw new Error(String(resp.status));
+  const resp=await fetch('./papers.json?v=640994dd');if(!resp.ok)throw new Error(String(resp.status));
   records=await resp.json();
   // Keep the same-day conference review and its supplements together.
   const latest=records.reduce((last,p)=>p.added&&(!last||p.added>=last.added)?p:last,null);
