@@ -215,18 +215,18 @@ To suggest a paper or correct a record, open an issue or submit a pull request. 
 
 [简体中文](./README.md#af-contribute) · [Back to top](#af-top)
 
-[atlas]: https://hcxfusion.github.io/AI4Fusion/
-[atlas-selected]: https://hcxfusion.github.io/AI4Fusion/?q=%E7%B2%BE%E9%80%89
-[atlas-tokamaks]: https://hcxfusion.github.io/AI4Fusion/?field=%E6%89%98%E5%8D%A1%E9%A9%AC%E5%85%8B
-[atlas-stellarators]: https://hcxfusion.github.io/AI4Fusion/?field=%E4%BB%BF%E6%98%9F%E5%99%A8
-[atlas-icf]: https://hcxfusion.github.io/AI4Fusion/?field=%E6%BF%80%E5%85%89%E4%B8%8E%E6%83%AF%E6%80%A7%E7%BA%A6%E6%9D%9F
-[atlas-diagnostics]: https://hcxfusion.github.io/AI4Fusion/?topic=%E8%AF%8A%E6%96%AD%E4%B8%8E%E5%8F%8D%E6%BC%94
-[atlas-simulation]: https://hcxfusion.github.io/AI4Fusion/?topic=%E7%89%A9%E7%90%86%E5%BB%BA%E6%A8%A1%E4%B8%8E%E4%BB%BF%E7%9C%9F
-[atlas-prediction]: https://hcxfusion.github.io/AI4Fusion/?topic=%E9%A2%84%E6%B5%8B%E4%B8%8E%E9%A2%84%E8%AD%A6
-[atlas-control]: https://hcxfusion.github.io/AI4Fusion/?topic=%E8%BF%90%E8%A1%8C%E4%B8%8E%E6%8E%A7%E5%88%B6
-[atlas-design]: https://hcxfusion.github.io/AI4Fusion/?topic=%E8%AE%BE%E8%AE%A1%E4%B8%8E%E4%BC%98%E5%8C%96
-[atlas-datasets]: https://hcxfusion.github.io/AI4Fusion/?topic=%E6%95%B0%E6%8D%AE%E4%B8%8E%E5%9F%BA%E5%87%86
-[atlas-engineering]: https://hcxfusion.github.io/AI4Fusion/?topic=%E6%9D%90%E6%96%99%E4%B8%8E%E5%B7%A5%E7%A8%8B
+[atlas]: https://thinklab-sjtu.github.io/Awesome-AI4Fusion/
+[atlas-selected]: https://thinklab-sjtu.github.io/Awesome-AI4Fusion/?q=%E7%B2%BE%E9%80%89
+[atlas-tokamaks]: https://thinklab-sjtu.github.io/Awesome-AI4Fusion/?field=%E6%89%98%E5%8D%A1%E9%A9%AC%E5%85%8B
+[atlas-stellarators]: https://thinklab-sjtu.github.io/Awesome-AI4Fusion/?field=%E4%BB%BF%E6%98%9F%E5%99%A8
+[atlas-icf]: https://thinklab-sjtu.github.io/Awesome-AI4Fusion/?field=%E6%BF%80%E5%85%89%E4%B8%8E%E6%83%AF%E6%80%A7%E7%BA%A6%E6%9D%9F
+[atlas-diagnostics]: https://thinklab-sjtu.github.io/Awesome-AI4Fusion/?topic=%E8%AF%8A%E6%96%AD%E4%B8%8E%E5%8F%8D%E6%BC%94
+[atlas-simulation]: https://thinklab-sjtu.github.io/Awesome-AI4Fusion/?topic=%E7%89%A9%E7%90%86%E5%BB%BA%E6%A8%A1%E4%B8%8E%E4%BB%BF%E7%9C%9F
+[atlas-prediction]: https://thinklab-sjtu.github.io/Awesome-AI4Fusion/?topic=%E9%A2%84%E6%B5%8B%E4%B8%8E%E9%A2%84%E8%AD%A6
+[atlas-control]: https://thinklab-sjtu.github.io/Awesome-AI4Fusion/?topic=%E8%BF%90%E8%A1%8C%E4%B8%8E%E6%8E%A7%E5%88%B6
+[atlas-design]: https://thinklab-sjtu.github.io/Awesome-AI4Fusion/?topic=%E8%AE%BE%E8%AE%A1%E4%B8%8E%E4%BC%98%E5%8C%96
+[atlas-datasets]: https://thinklab-sjtu.github.io/Awesome-AI4Fusion/?topic=%E6%95%B0%E6%8D%AE%E4%B8%8E%E5%9F%BA%E5%87%86
+[atlas-engineering]: https://thinklab-sjtu.github.io/Awesome-AI4Fusion/?topic=%E6%9D%90%E6%96%99%E4%B8%8E%E5%B7%A5%E7%A8%8B
 
 [mast]: https://ukaea.github.io/fair-mast/metadata.html
 [level2]: https://ukaea.github.io/fair-mast/level2-data.html
