@@ -2,7 +2,7 @@
 
 # <img src="./mark.svg" alt="" width="34" height="34"> Awesome AI for Fusion
 
-[简体中文](./README.md) · **English**  |  [Fusion Atlas][atlas] · [Papers](#af-papers) · [Datasets & code](#af-data) · [Contribute](#af-contribute)
+[简体中文](./README.md) · **English**  |  [Fusion Atlas][atlas] · [Papers](#af-papers) · [Datasets & code](#af-data)
 
 A curated collection of papers, datasets and software on AI for fusion energy, maintained by [Thinklab](https://github.com/Thinklab-SJTU) at Shanghai Jiao Tong University.
 
@@ -206,14 +206,6 @@ Links lead to the original projects. Access to simulation data or model weights 
 | **Diamond Polishing** | Vibration signals and changes in surface roughness during capsule polishing | [Project & data][diamond] |
 
 [More datasets and benchmarks][atlas-datasets] · [Materials and engineering][atlas-engineering] · [简体中文](./README.md#af-data) · [Back to top](#af-top)
-
-<a name="af-contribute"></a>
-
-## Contributing
-
-To suggest a paper or correct a record, open an issue or submit a pull request. Include the title, a DOI or stable link, and one sentence on the fusion task. If a paper is already in [the catalog](./papers.json), please include its record ID so we can link the preprint and published versions.
-
-[简体中文](./README.md#af-contribute) · [Back to top](#af-top)
 
 [atlas]: https://thinklab-sjtu.github.io/Awesome-AI4Fusion/
 [atlas-selected]: https://thinklab-sjtu.github.io/Awesome-AI4Fusion/?q=%E7%B2%BE%E9%80%89

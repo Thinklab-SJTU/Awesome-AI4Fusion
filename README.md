@@ -2,7 +2,7 @@
 
 # <img src="./mark.svg" alt="" width="34" height="34"> Awesome AI for Fusion
 
-**简体中文** · [English](./README.en.md)  |  [Fusion Atlas 文献库][atlas] · [精选论文](#af-papers) · [数据集与代码](#af-data) · [参与维护](#af-contribute)
+**简体中文** · [English](./README.en.md)  |  [Fusion Atlas 文献库][atlas] · [精选论文](#af-papers) · [数据集与代码](#af-data)
 
 上海交通大学 [Thinklab](https://github.com/Thinklab-SJTU) 维护的人工智能与核聚变研究资源库，收录代表性论文、数据集和开源工具。
 
@@ -206,14 +206,6 @@
 | **Diamond Polishing** | 金刚石靶丸抛光过程中的振动信号与表面粗糙度变化 | [项目与数据][diamond] |
 
 [更多数据集与评测基准][atlas-datasets] · [材料与工程][atlas-engineering] · [English](./README.en.md#af-data) · [回到顶部](#af-top)
-
-<a name="af-contribute"></a>
-
-## 参与维护
-
-欢迎通过 Issue 或 Pull Request 补充论文、数据集或更正信息。推荐论文时，请附上题名、DOI 或稳定链接，并用一句话介绍它研究的聚变问题。如果[文献库](./papers.json)已有相关条目，请一并注明文献编号，方便合并预印本与正式发表版本。
-
-[English](./README.en.md#af-contribute) · [回到顶部](#af-top)
 
 [atlas]: https://thinklab-sjtu.github.io/Awesome-AI4Fusion/
 [atlas-selected]: https://thinklab-sjtu.github.io/Awesome-AI4Fusion/?q=%E7%B2%BE%E9%80%89
