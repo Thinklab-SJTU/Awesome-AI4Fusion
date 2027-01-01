@@ -138,15 +138,15 @@ On TCV, a learned controller adjusted coil voltages to shape the plasma. On DIII
 
 **Learning from recorded discharges and uncertain dynamics**
 
-1. [Occupancy Reward Shaping: Improving Credit Assignment in Offline Goal-Conditioned Reinforcement Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/5683583b88da51c79d2eb263f295286e-Abstract-Conference.html) · *ICLR 2026*<br>Tracking pressure, density and rotation in DIII-D simulations
+1. [Occupancy Reward Shaping: Improving Credit Assignment in Offline Goal-Conditioned Reinforcement Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/5683583b88da51c79d2eb263f295286e-Abstract-Conference.html) · *ICLR 2026*<br>Tracking normalized beta, electron density and ion rotation in DIII-D simulations
 2. [Bayes Adaptive Monte Carlo Tree Search for Offline Model-based Reinforcement Learning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/43f55776896a2e33239c2954519f605e-Abstract-Conference.html) · *ICLR 2026*<br>Planning under uncertainty in the plasma response
 3. [Policy-Driven World Model Adaptation for Robust Offline Model-based Reinforcement Learning](https://proceedings.mlr.press/v306/chen26fl.html) · *ICML 2026*<br>Testing plasma control policies under model mismatch
 
 **Feedback and exploration in simulation**
 
 1. [PID-Inspired Inductive Biases for Deep Reinforcement Learning in Partially Observable Control Tasks](https://proceedings.neurips.cc/paper_files/paper/2023/hash/ba1c5356d9164bb64c446a4b690226b0-Abstract-Conference.html) · *NeurIPS 2023*<br>Adjusting neutral beam power using past measurements
-2. [An Experimental Design Perspective on Model-Based Reinforcement Learning](https://iclr.cc/virtual/2022/poster/6697) · *ICLR 2022*<br>Selecting informative simulations for pressure control
-3. [Exploration via Planning for Information about the Optimal Trajectory](https://proceedings.neurips.cc/paper_files/paper/2022/hash/b90cb10d4dae058dd167388e76168c1b-Abstract-Conference.html) · *NeurIPS 2022*<br>Learning to track pressure and rotation together
+2. [An Experimental Design Perspective on Model-Based Reinforcement Learning](https://iclr.cc/virtual/2022/poster/6697) · *ICLR 2022*<br>Selecting informative simulations for normalized beta control
+3. [Exploration via Planning for Information about the Optimal Trajectory](https://proceedings.neurips.cc/paper_files/paper/2022/hash/b90cb10d4dae058dd167388e76168c1b-Abstract-Conference.html) · *NeurIPS 2022*<br>Learning to track normalized beta and core toroidal rotation simultaneously
 
 [More papers in Fusion Atlas][atlas-control] · [简体中文](./README.md#af-control) · [Back to top](#af-top)
 
